@@ -37,7 +37,7 @@ export default function Home() {
 
   return (
     <main className="hero-shell">
-      <section className="hero-container hero-container--luxury hero-container--centered">
+      <section className="hero-container">
         <motion.div
           className="hero-glow hero-glow--one"
           initial={{ opacity: 0, scale: 0.8 }}

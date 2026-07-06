@@ -20,9 +20,13 @@ body, html {
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
-  font-size: 100px;
-  height: 100vh;
+  font-size: 4rem;
   width: 100%;
+  min-height: calc(100vh - 2.35rem) !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 2rem 1rem !important;
 }
 
 /* register */
@@ -50,7 +54,6 @@ button {
   background-size: cover;
   background-repeat: no-repeat;
   font-size: 4rem;
-  /* font-size: 100px; */
   height: 100vh;
   width: 100%;
   display: flex;
@@ -60,19 +63,6 @@ button {
   text-align: center;
   box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.2);
   object-fit: contain;
-}
-.hero-container >h1 {
-    color: #fff;
-    font-size: 100px;
-    margin-top: -100px;
-}
-
-.hero-container >p {
-    margin-top: 8px;
-    color: #fff;
-    font-size: 32px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 
-            'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 @media screen and (max-width: 960px) {
@@ -94,17 +84,9 @@ button {
     font-size: 1.2rem;
   }
 
-  /* .btn--large {
-    width: 100%;
-    font-size: 1rem;
-    padding: 12px;
-  } */
-
   .hero-btns { 
-    /* flex-direction: column;  */
     gap: 12px; 
     width: 100%; 
-    /* max-width: 300px;  */
  }
 }
 
@@ -675,7 +657,7 @@ body {
   overflow: hidden;
 }
 
-.hero-container.hero-container--luxury {
+.hero-container{
   position: relative;
   min-height: 100vh;
   height: auto;
@@ -684,16 +666,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image:
-    linear-gradient(115deg, rgba(0, 0, 0, 0.86), rgba(0, 0, 0, 0.45)),
-    url('/Dontringbell.jpg');
-  background-position: center;
-  background-size: cover;
-  box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.18);
-  isolation: isolate;
 }
 
-.hero-container--luxury::before {
+.hero-container::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -752,7 +727,7 @@ body {
   backdrop-filter: blur(14px);
 }
 
-.hero-container--luxury .hero-title {
+.hero-container .hero-title {
   max-width: 760px;
   margin: 1.3rem 0 1rem;
   color: #fff;
@@ -762,7 +737,7 @@ body {
   text-wrap: balance;
 }
 
-.hero-container--luxury .hero-subtitle {
+.hero-container .hero-subtitle {
   max-width: 620px;
   margin: 0 0 2rem;
   color: var(--text-soft);
@@ -770,7 +745,7 @@ body {
   line-height: 1.65;
 }
 
-.hero-container--luxury .hero-btns {
+.hero-container .hero-btns {
   display: flex;
   flex-wrap: wrap;
   gap: 0.9rem;
@@ -923,7 +898,7 @@ body {
     text-align: center;
   }
 
-  .hero-container--luxury .hero-btns {
+  .hero-container .hero-btns {
     justify-content: center;
   }
 
@@ -937,7 +912,7 @@ body {
     padding-top: 1.35rem;
   }
 
-  .hero-container.hero-container--luxury {
+  .hero-container {
     padding: 5.8rem 1rem 3rem;
   }
 
@@ -1097,23 +1072,7 @@ a {
   border-radius: 2rem !important;
   color: var(--premium-text) !important;
   box-shadow: 0 30px 90px rgba(0,0,0,0.34), inset 0 1px 0 rgba(255,255,255,0.08) !important;
-  backdrop-filter: blur(20px) saturate(125%);
   -webkit-backdrop-filter: blur(20px) saturate(125%);
-}
-
-.logincontainer {
-  min-height: calc(100vh - 2.35rem) !important;
-  height: auto !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  padding: 2rem 1rem !important;
-  background-image:
-    linear-gradient(115deg, rgba(0,0,0,0.82), rgba(0,0,0,0.38)),
-    url('/boat.jpg') !important;
-  background-size: cover !important;
-  background-position: center !important;
-  font-size: inherit !important;
 }
 
 .logincontainer .container,
@@ -1306,29 +1265,24 @@ table.program,
   background: rgba(94, 242, 161, 0.09) !important;
 }
 
-/* Centered landing without VercelV0Chat */
-.hero-container--centered {
-  text-align: center;
-}
-
 .hero-copy--centered {
   width: min(980px, 100%);
   margin: 0 auto;
   text-align: center !important;
 }
 
-.hero-container--luxury .hero-title {
+.hero-container.hero-title {
   margin-left: auto !important;
   margin-right: auto !important;
 }
 
-.hero-container--luxury .hero-subtitle {
+.hero-container .hero-subtitle {
   margin-left: auto !important;
   margin-right: auto !important;
 }
 
 .hero-btns--centered,
-.hero-container--luxury .hero-btns--centered {
+.hero-container .hero-btns--centered {
   justify-content: center !important;
 }
 
@@ -1455,7 +1409,7 @@ table.program,
     white-space: nowrap;
   }
 
-  .hero-container.hero-container--luxury {
+  .hero-container {
     padding-top: 5.8rem !important;
   }
 
