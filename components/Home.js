@@ -52,7 +52,7 @@ export default function Home() {
         />
 
         <motion.div
-          className="hero-copy hero-copy--centered"
+          className="hero-copy"
           initial={{ opacity: 0, y: 34 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, ease: "easeOut" }}
